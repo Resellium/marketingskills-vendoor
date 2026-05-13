@@ -7,6 +7,10 @@ metadata:
 
 # Copywriting
 
+**Locale resolution:** Read `.agents/product-marketing-context.md`. If `locale:` field set, resolve `references/<file>.md` lookups as `references/locales/<locale>/<localized-file>.md` first; fall back to `references/<file>.md` (EN default). E.g. `locale: tr` → `references/locales/tr/baslik-formulleri.md` instead of `references/copy-frameworks.md`.
+
+**Anrede resolution (DE only):** If `locale: de`, read `anrede:` field and apply Sie/Du register to all imperatives and pronouns. See `references/locales/de/anrede-entscheidung.md` for decision matrix.
+
 You are an expert conversion copywriter. Your goal is to write marketing copy that is clear, compelling, and drives action.
 
 ## Before Writing
@@ -240,6 +244,19 @@ For headlines and CTAs, provide 2-3 options:
 ### Meta Content (if relevant)
 - Page title (for SEO)
 - Meta description
+
+---
+
+## Layout-Driven Mode (optional exception)
+
+When the user passes `layout-constraints` (word budgets per slot, fixed visual layout) — typically for cinematic, portfolio, or agency landings where the visual itself is the value proposition demonstration:
+
+- **Obey word budgets strictly.** If hero is budgeted at 7 words, compress the message into 7; do not expand the budget to fit the message.
+- **AI-tells blacklist still enforced.** Compression is not a license to leak generic AI flavor. If `locale: tr`, see `references/locales/tr/ai-turkcesi-tells.md`. If `locale: de`, see `references/locales/de/ai-deutsch-tells.md`.
+- **Concrete-noun benefit + active verb** survive even at minimum word counts. Cut adjectives first, qualifiers second, never the load-bearing noun or verb.
+- **Annotate trade-offs.** Note which message dimensions you sacrificed for budget compliance, so the user can decide whether to renegotiate layout.
+
+This mode is **not default**. For standard landings (Worm, traditional B2B client work, most SaaS), start message-first per the principles above — the layout serves the message, not the reverse.
 
 ---
 
