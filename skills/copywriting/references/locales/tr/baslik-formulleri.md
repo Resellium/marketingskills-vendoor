@@ -134,6 +134,28 @@ Aşağıda her damar için yapı + ünlü örnek + ne zaman kullanılır + alter
 
 ---
 
+## 7. Kapsam-Konsolidasyon Damarı (Anglo "Single-Platform Hero"un TR karşılığı)
+
+**Yapı:** [Konsolidasyon ifadesi] + [kapsam vurgusu]. Multi-function SaaS / multi-disciplinary studio için parça-bütün kaygısını çözmek için kullanılır.
+
+**Canlı TR canon örnekleri (2026-05-13 pazar gözlemi):**
+> "Tek Platformda Deneyim Yönetimi Çözümleri" (Pisano)
+> "All your operations on a single platform" (Logo Yazılım — EN ama TR'de "Tek platformda tüm işlemler" doğal karşılık)
+> "Manage all your marketing activities in one place" (SmartMessage)
+
+**TR uyarlamalar:**
+- "Marka, web, AI agent. Üçünü de tek ekipten."
+- "Tek ekip. Tek süreç. Üç farklı uzmanlık."
+- "Bir ortak yeter."
+
+**Ne zaman kullanılır:** Çok-disiplin studio / multi-function SaaS / consulting + product hybrid. Müşterinin "3 ayrı tedarikçi yerine 1 ekip" değer önermesini öne almak istediğinde.
+
+**Anti-pattern:** "Tek platform" sözünü somut iş listesi olmadan yazma. "Her şey bir arada" = anlamsız. "Marka + web + AI agent — üç ana iş dilimi" = somut ve test edilebilir.
+
+**Citation:** TR canlı pazar 2026-05-13 (Pisano, Logo, SmartMessage).
+
+---
+
 ## Headline yazımı için reverse-engineering disiplini
 
 Türkçe'de "Sugarman headline patterns" gibi codified bir kaynak **yok**. Pratisyenler MediaCat arşivinden + Kristal Elma kazanan kampanyalardan tersine mühendislik yapar:
