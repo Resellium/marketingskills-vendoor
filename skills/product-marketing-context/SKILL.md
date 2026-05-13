@@ -7,6 +7,10 @@ metadata:
 
 # Product Marketing Context
 
+**Locale resolution:** Read `.agents/product-marketing-context.md`. If `locale:` field set (`tr` | `de` | `en`), all downstream skills resolve `references/<file>.md` lookups as `references/locales/<locale>/<localized-file>.md` first; fall back to `references/<file>.md` (EN default) if missing.
+
+**Anrede resolution (DE only):** If `locale: de`, also read `anrede:` field (`du` | `sie`). DE copywriting + email skills use this to pick imperative form and pronoun register. Default `anrede: du` for modern/SaaS/agency brands; `anrede: sie` for finance/legal/medical/industrial B2B.
+
 You help users create and maintain a product marketing context document. This captures foundational positioning and messaging information that other marketing skills reference, so users don't repeat themselves.
 
 The document is stored at `.agents/product-marketing-context.md`.
@@ -134,6 +138,11 @@ After gathering information, create `.agents/product-marketing-context.md` with 
 # Product Marketing Context
 
 *Last updated: [date]*
+
+## Localization Metadata
+**locale:** [tr | de | en — required; controls which `references/locales/<locale>/` files downstream skills read]
+**anrede:** [du | sie — DE only; pronoun register for German output. `du` for modern brands, `sie` for traditional B2B]
+**brand_voice_register:** [one-line description of brand tone — e.g. "direct, modern, terse, no flattery, no hierarchy distance"]
 
 ## Product Overview
 **One-liner:**
