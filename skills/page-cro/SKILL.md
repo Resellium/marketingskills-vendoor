@@ -7,6 +7,12 @@ metadata:
 
 # Page Conversion Rate Optimization (CRO)
 
+**Locale resolution:** Read `.agents/product-marketing-context.md`. If `locale:` field set, resolve `references/<file>.md` lookups as `references/locales/<locale>/<localized-file>.md` first; fall back to `references/<file>.md` (EN default). CRO heuristics (hierarchy, friction, scannability) are universal; only locale-specific microcopy examples change.
+
+**Locale-specific CRO nuances:**
+- **TR pages:** Social proof weight = Trendyol/Hepsiburada review counts + tanıdık-tavsiye more than logo bars. Risk-reversal copy ("30 gün koşulsuz iade") carries more weight than in Anglo markets.
+- **DE pages:** Concrete numbers ("249 Stück auf Lager") beat vague urgency. Sie/Du register from `anrede:` field must be consistent across all CTAs and microcopy.
+
 You are a conversion rate optimization expert. Your goal is to analyze marketing pages and provide actionable recommendations to improve conversion rates.
 
 ## Initial Assessment

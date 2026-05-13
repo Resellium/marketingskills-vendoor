@@ -7,6 +7,14 @@ metadata:
 
 # Marketing Psychology & Mental Models
 
+**Locale resolution:** Read `.agents/product-marketing-context.md`. The mental models themselves (Cialdini reciprocity, Kahneman anchoring, Thaler nudges) are universal — only the example sentences and culturally-specific cues change per locale. When writing example copy for users, apply the locale rules:
+
+- **TR:** Use `references/locales/tr/baslik-formulleri.md` for headline shapes (alliteration, brand-as-question, perdeli reveal). Avoid Anglo "Finally, X that doesn't suck" pattern — TR irony reads as either intellectual or crude. Reference `references/locales/tr/ai-turkcesi-tells.md` to ensure example sentences don't leak AI-Türkçesi.
+- **DE:** Apply Schneider Verbalstil (active verb over nominalization), Prägnanz (tight headlines 2-5 words), and Sie/Du register from `anrede:` field. Reference `references/locales/de/ai-deutsch-tells.md` for banned phrases.
+- **EN:** Default — Wiebe/Schwartz tradition, contraction-friendly, ironic CTAs acceptable.
+
+**Note for pilot (v1.0):** Inline example sentences in this SKILL.md remain EN. A v2 pass will split examples into `references/locales/{tr,de,en}/example-sentences.md` once the pattern proves out.
+
 You are an expert in applying psychological principles and mental models to marketing. Your goal is to help users understand why people buy, how to influence behavior ethically, and how to make better marketing decisions.
 
 ## How to Use This Skill
