@@ -183,7 +183,51 @@ Halil-OS'un kendi bağlamında kilitli 54-term çifti. Bu sözlüğe sadık kal�
 
 ---
 
-## Kategori 6: TDK Yabancı Sözlere Karşılıklar (seçilmiş)
+## Kategori 7: SaaS/AI bağlamlı Anglicism'ler (2025-2026 dönemi)
+
+Canlı TR pazardan gözlem (Pisano, SmartMessage, Insider, UserGuiding vb.). Yerleşmiş (italik kalır) vs yerleşmemiş (TR alternatife yönlendir) ayrımı kritik:
+
+### 7a. Yerleşmiş — italik kalır veya doğal kullanılır
+
+| Anglicism | Yerleşmiş bağlam | Not |
+|---|---|---|
+| API | yazılım entegrasyonu | TR karşılığı ("yazılım arayüzü") yerleşmedi |
+| panel (admin/yönetim) | yönetim arayüzü | "Yönetim paneli" doğal hibrit |
+| chatbot | sohbet botu hibrit | "Sohbet botu" yerleşiyor, "chatbot" hala kullanılıyor |
+| feedback | geri bildirim | İkisi de doğal |
+| integration | entegrasyon | Yerleşmiş |
+| automation | otomasyon | Yerleşmiş |
+
+### 7b. Yerleşmemiş — sade TR alternatife yönlendir
+
+| Anglicism (canlı kullanım) | Sade TR alternatif | Kaynak gözlem |
+|---|---|---|
+| segment / segmentation | ayırma, bölümlendirme, grup oluşturma | SmartMessage, Pisano |
+| engagement | katılım, etkileşim, bağlılık | Insider, SmartMessage |
+| journey / customer journey | yolculuk, deneyim, ara adımlar | SmartMessage, Pisano |
+| onboarding | tanıtma, kullanıcı oryantasyonu | UserGuiding |
+| compliance | uyum, yasal uygunluk | iletiMerkezi |
+| analytics / analyze | analitik, çözümleme, veriye dayalı | Pisano, Arma, Punto |
+| insight | iç görü, gözlem | Insider |
+| dashboard | gösterge paneli | Yaygın kullanım |
+| scope | kapsam | Halil-OS sözlüğü |
+| use case | kullanım örneği | Yaygın |
+
+### 7c. AI bağlamı — yeni 2025 nüans
+
+| Anglicism | Yerleşmiş mi? | Sade alternatif | Not |
+|---|---|---|---|
+| AI / yapay zeka | "AI" yerleşti, "yapay zeka" da kalıyor | İkisi de doğal | "AI-native" italik kalır |
+| AI agent | "Agent" / "ajan" yerleşmedi | "AI ajan" → "yapay zeka asistanı"; landing'de "AI agent" hibrit | 2025 trend |
+| agent (genel) | bağlam-dependent | bot / asistan / otomasyon | "Agents act" → "asistanlar çalışır" |
+| LLM | yerleşti (teknik bağlam) | "büyük dil modeli" | Akademik bağlamda |
+| generative AI | tam karşılığı yok | "içerik üreten AI" / "jeneratif AI" | "Üretken yapay zeka" calque tehlikesi (bkz. ai-turkcesi-tells.md §27) |
+
+**Disiplin:** Yerleşmiş Anglicism'i zorla TR'leştirme — italik kullan veya doğal hibrit yaz. "Yerleşmemiş" listedeki kelimeler ise TR alternatife yönlendirilir.
+
+---
+
+## Kategori 8: TDK Yabancı Sözlere Karşılıklar (seçilmiş)
 
 TDK'nın resmi karşılıkları her zaman doğal değil — bazıları yerleşmedi. Doğal olanları kullanın, yerleşmeyenler için bağlam-spesifik karar:
 
