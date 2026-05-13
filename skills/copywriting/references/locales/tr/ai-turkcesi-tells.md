@@ -138,6 +138,42 @@ Plaza Türkçesi tam liste: [../../../copy-editing/references/locales/tr/sade-tu
 
 ---
 
+## G. Bilişim/SaaS calque'ları (5 kalıp, 2025-2026 dönemi)
+
+Türkiye SaaS pazarında AI/teknoloji bağlamlı çevirilerde sıkça düşülen tuzaklar. Mevcut Plaza Türkçesi (E blok) blokundan farklı — bunlar **tek-kelime Anglicism değil, cümle yapı calque'ı**.
+
+### 26. "AI'ı işine nasıl koyarsın?" tipi Anglo "put X into Y" calque'i
+**Yapı:** İngilizce "put AI into your business" cümle yapısının TR'ye düz çevirisi. "Koymak" fiili soyut araç-iş bağlamında doğal değil.
+**Kötü:** AI'ı işine nasıl koyarsın?
+**Düzelt:** "AI senin işine nasıl yarar?" / "Hangi sürecini AI'a teslim edersin?" / "AI ile hangi işini hızlandırırsın?"
+**Kaynak:** Vendoor pilot iter-1 (2026-05-13) — Halil sniff test yakaladı
+
+### 27. "Üretken yapay zeka tabanlı" — "AI-powered" calque'i
+**Yapı:** Generative AI'ın TR'ye kelime-kelime çevirisi. "Tabanlı" eki ekosistem sızıntısı (powered-by calque'i).
+**Kötü:** Üretken yapay zeka tabanlı bir asistanla güçlendirilmiş…
+**Düzelt:** "AI-destekli asistanla…" veya "İçerik üreten AI ile…" veya "Yapay zekâ destekli asistan."
+**Kaynak:** Canlı TR pazar gözlemi 2026-05-13 (Pisano TR landing)
+
+### 28. Acronym dumping (XM / CX / RPA — açıklamasız)
+**Yapı:** İlk geçişte acronym tam adı söylenmeden kullanılır. Anglo SaaS standardı ama TR okurun bağlamı yok.
+**Kötü:** Merkezi XM platformunuzla…
+**Düzelt:** İlk geçişte tam ad: "Merkezi deneyim yönetimi (XM) platformunuzla…" — sonrakilerde XM kullan.
+**Kaynak:** Canlı TR pazar 2026-05-13
+
+### 29. Mixed-lang technical ("AI-powered chatbots" TR sayfa içinde)
+**Yapı:** TR cümle içinde iki kelime İngilizce kalıyor. Code-switching tells.
+**Kötü:** AI-powered chatbots ile…
+**Düzelt:** "Yapay zeka destekli sohbet botları ile…" VEYA tüm sayfayı İngilizce'ye çevir, hibrit YASAK.
+**Kaynak:** Canlı TR pazar 2026-05-13 (SmartMessage benzeri)
+
+### 30. Anglo metrik yapısı ("5x product usage", "30% support cost reduction")
+**Yapı:** Sayı-önce Anglo formatı TR'de rakam-sonra olmalı; "kat" Türkçe "x" yerine.
+**Kötü:** 5x ürün kullanımı, 30% destek maliyeti düşüşü
+**Düzelt:** "5 kat ürün kullanımı artışı", "%30 destek maliyeti düşüşü" (TR yüzdede %-önce, çarpanda "kat" eki)
+**Kaynak:** Canlı pazar gözlemi 2026-05-13
+
+---
+
 ## F. Yapısal teşhis (3 kalıp)
 
 ### 24a. Simetrik cümle uzunluğu
