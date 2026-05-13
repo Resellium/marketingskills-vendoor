@@ -122,6 +122,26 @@ Im Marketing-Mainstream sind manche Anglicismen geblieben (E-Mail, Online, Softw
 
 **Quelle:** Phantagon *Anglizismen Denglisch*; textbest *Anglizismen Content-Marketing*.
 
+### 5b. AI/SaaS-Anglizismen (2025-2026 era — DACH live-market)
+
+Neue Anglizismen aus 2026-05 DACH-Marktbeobachtung (Notion, Monday, Zapier, DeepL, Ramp, Contentful):
+
+| Anglicism (live use) | Etabliert? | Sade DE Alternative | Hinweis |
+|---|---|---|---|
+| Agent / agents (AI-Kontext) | Im Anlauf (2025) | Assistent / Bot / Automatisierung | Bei Häufigkeit > 3x pro Absatz Floskel-Verdacht |
+| Guardrails | Nicht etabliert | Schutzmechanismen / Sicherheitsregeln | DSGVO-Kontext bevorzugen |
+| Governance / governed | Geschäftsfeld-spezifisch | Kontrolle / Regulierung / Steuerung | Enterprise-B2B kontextabhängig |
+| At scale | Englisch dominiert | Im großen Maßstab / großflächig | Englisches Calque-Risiko |
+| End-to-end (E2E) | Tech-Jargon etabliert | Vom Anfang bis zum Ende / durchgängig | Tech-Context OK, sonst übersetzen |
+| Insights gewinnen | Im Anlauf | Erkenntnisse gewinnen / Einsichten | "Insights" Anglo-Calque-Risiko |
+| Innovative Lösung | Cliché (AI-Tell) | Konkretes Beispiel statt Floskel | siehe ai-deutsch-tells.md §20 |
+| Hyper-relevant | Englisch dominiert | Maßgeschneidert / passgenau / individuell | Calque |
+| Powered by AI | Englisch dominiert | KI-gestützt / mit KI / durch AI ergänzt | Standardform: "KI-gestützt" |
+
+**Disziplin:** Etablierte Anglizismen (API, Cloud, Tech-Stack) bleiben — Übersetzungszwang erzeugt unnatürlichen Text. Nicht etablierte Anglizismen erfordern Übersetzung zur Lesbarkeit.
+
+**Quelle:** DACH live-market research 2026-05-13 (`~/halil-os/OS/raw/2026-05-13-dach-modern-b2b-landing-patterns.md`)
+
 ---
 
 ## Kategorie 6: Lange Sätze → Kurze Sätze
