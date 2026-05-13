@@ -137,6 +137,42 @@ ChatGPT-, Claude-, Gemini- und vergleichbare LLM-Ausgaben in deutscher Sprache z
 
 ---
 
+## D. 2025-2026 Ära Tells (AI/SaaS-Marketing-Trend)
+
+Neue Patterns aus DACH live-market research (Notion, Monday, Zapier, DeepL, Contentful, Ramp — 2025-2026). Diese sind noch nicht in den Klassik-Listen (A-C), aber zeigen aktuelle KI-Marketing-Sprache.
+
+### 26. "Agents"-Personifikation (Über-Verwendung)
+**Schlecht:** "Notion-Agents arbeiten 24/7 für dich."; "Agents handeln, du führst."
+**Hinweis:** "Agents" als 2025-Modewort. Bei zu vielen Erwähnungen wirkt der Text wie ein KI-Tools-Listing. Sparsam einsetzen.
+**Korrekt:** Kontext-bezogen: "Bot", "Assistent", "automatisierte Aufgabe" oder einfach "Automatisierung" — wo es Sinn ergibt.
+**Quelle:** Notion, Monday.com, Zapier, DeepL (live 2026-05)
+
+### 27. "Governed AI" + Safety-Beruhigung (Enterprise-Trust)
+**Schlecht:** "AI-Automatisierung, kontrolliert."; "Guardrails setzen, Modellzugriff verwalten."
+**Hinweis:** Enterprise-Trust-Sprache, aber wird zur Floskel wenn nicht durch konkrete Mechanismen belegt.
+**Korrekt:** Konkrete Sicherheitsmechanismen statt Schlagwort: "DSGVO-konform", "Datenresidenz in der EU", "Audit-Log für alle Modellzugriffe".
+**Quelle:** Zapier, Ramp (live 2026-05)
+
+### 28. "Personalisierung = Pflicht" (Anti-Filler-Angriff)
+**Schlecht:** "Ohne Personalisierung ist Ihr Content nur Füllmaterial."
+**Hinweis:** Stark aber wird inflationär. Wirkt aggressiv, wenn nicht durch konkrete Personalisierungs-Beispiele gedeckt.
+**Korrekt:** Konkretes Beispiel: "Eine generische Subject-Line: 15% Öffnungsrate. Personalisierte mit Vorname + Branche: 34%. Sehen Sie?"
+**Quelle:** Contentful (live 2026-05)
+
+### 29. "Night Shift" / 24/7-Always-On Metapher
+**Schlecht:** "Treffen Sie die Nachtschicht. Notion-Agents arbeiten 24/7."
+**Hinweis:** Humanisiert AI durch Schichtarbeits-Metapher. Modern aber wird Floskel sobald mehrere Anbieter es kopieren.
+**Korrekt:** Sachlicher Funktionalitäts-Hinweis: "Läuft im Hintergrund, auch nach Feierabend." Oder direkt: "24/7 verfügbar — ohne menschliche Intervention."
+**Quelle:** Notion (live 2026-05)
+
+### 30. "Simple language" / "natürliche Sprachanweisungen" Accessibility-Claim
+**Schlecht:** "Automatisieren Sie Geschäftsprozesse mit einfachen Sprachanweisungen."
+**Hinweis:** "Simple language" Anglo-Calque. DE-natürlich: "natürliche Sprachanweisungen" oder "in alltäglichem Deutsch".
+**Korrekt:** "Beschreibe deine Aufgabe in deinen eigenen Worten — der Bot kümmert sich um den Rest."
+**Quelle:** DeepL, Zapier (live 2026-05)
+
+---
+
 ## Quick-Mental-Check vor dem Schreiben
 
 Bevor du den ersten Satz schreibst:
